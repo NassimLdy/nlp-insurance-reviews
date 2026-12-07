@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+gensim
+wordcloud
+nltk
+pyspellchecker
+openpyxl
+tensorflow
+shap
+rank_bm25
+transformers
+sentencepiece
+sacremoses
